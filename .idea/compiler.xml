@@ -7,12 +7,18 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="s039_JAVAMaven" />
-        <module name="corenetworks" />
         <module name="Informatica" />
+        <module name="MiPrimerSpringBoot" />
+        <module name="corenetworks" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="informatica" target="27" />
     </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="MiPrimerSpringBoot" options="-parameters" />
+    </option>
   </component>
 </project>
