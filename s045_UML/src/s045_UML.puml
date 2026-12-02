@@ -1,0 +1,33 @@
+@startuml
+
+class Main {
++ main (args: String[])
+}
+
+class CarritoCompra {
+
+ - articulos: List<Videojuego>
+ - total: double
+
+ + añadirJuego (juego: Videojuego) : void
+ + calcularTotal (): double
+ + mostrarResumen () : void
+ + vaciar () : void
+
+}
+
+class Videojuego {
+
+ - titulo : String
+ - precio : double
+
+ + getTitulo () : String
+ + getPreci () : double
+ + toString () : String
+
+}
+
+Main "1" --> "1" CarritoCompra : usa
+CarritoCompra "1" *-- "0..*" Videojuego : Contiene
+
+@enduml
