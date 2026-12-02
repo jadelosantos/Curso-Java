@@ -3,8 +3,11 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Curso-Java.iml" filepath="$PROJECT_DIR$/Curso-Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Design Patterns/Design Patterns.iml" filepath="$PROJECT_DIR$/Design Patterns/Design Patterns.iml" />
       <module fileurl="file://$PROJECT_DIR$/Extra/Extra.iml" filepath="$PROJECT_DIR$/Extra/Extra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Design Patterns/Factory method/Factory method.iml" filepath="$PROJECT_DIR$/Design Patterns/Factory method/Factory method.iml" />
       <module fileurl="file://$PROJECT_DIR$/Informatica.iml" filepath="$PROJECT_DIR$/Informatica.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Design Patterns/Singletone/Singletone.iml" filepath="$PROJECT_DIR$/Design Patterns/Singletone/Singletone.iml" />
       <module fileurl="file://$PROJECT_DIR$/UML_Jugador_Videojuegos/UML_Jugador_Videojuegos.iml" filepath="$PROJECT_DIR$/UML_Jugador_Videojuegos/UML_Jugador_Videojuegos.iml" />
       <module fileurl="file://$PROJECT_DIR$/Web/Web.iml" filepath="$PROJECT_DIR$/Web/Web.iml" />
       <module fileurl="file://$PROJECT_DIR$/java_parte3modulo1/java_parte3modulo1.iml" filepath="$PROJECT_DIR$/java_parte3modulo1/java_parte3modulo1.iml" />
