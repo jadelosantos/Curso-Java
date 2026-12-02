@@ -1,0 +1,81 @@
+@startuml
+
+class Main {
+
+ - carrito : CarritoCompra
+
+ + main (args: String[])
+
+}
+
+class CarritoCompra {
+
+ - articulos: List<Videojuego>
+ - total: double
+
+ + añadirJuego (juego: Videojuego) : void
+ + calcularTotal (): double
+ + mostrarResumen () : void
+ + vaciar () : void
+
+}
+
+abstract class Componente {
+ - nombre : String
+ - precio : double
+
+ + getNombre () : String
+ + getPrecio () : double
+ + getTipo () : String
+
+
+}
+
+class PC {
+
+ - modelo : String
+ - precio : double
+
+ +getTipo () : String
+ + toString () : String
+
+
+}
+
+class Monitor {
+
+ - pulgadas : int
+ - resolucion : String
+
+ +getTipo () : String
+ + toString () : String
+
+}
+
+class Raton {
+
+ - tipo : String
+
+ +getTipo () : String
+ + toString () : String
+
+}
+
+class Teclado {
+
+ - tipo : String
+
+ +getTipo () : String
+ + toString () : String
+
+
+}
+
+Main "1" --> "1" CarritoCompra : usa
+CarritoCompra "1" *-- "0..*" Componente : Contiene
+Componente -- PC
+Componente -- Teclado
+Componente -- Raton
+Componente -- Monitor
+
+@enduml
