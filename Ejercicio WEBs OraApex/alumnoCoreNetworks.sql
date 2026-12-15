@@ -1,0 +1,6 @@
+CREATE TABLE alumnoCoreNetworks (
+    id NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nombre VARCHAR2(100),
+    apellidos VARCHAR2(100),
+    email VARCHAR2(150)
+);

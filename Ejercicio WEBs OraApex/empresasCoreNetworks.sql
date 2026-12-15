@@ -1,0 +1,6 @@
+CREATE TABLE empresasCoreNetworks (
+    id NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nombre VARCHAR2(100),
+    sector VARCHAR2(100),
+    ciudad VARCHAR2(100)
+);
