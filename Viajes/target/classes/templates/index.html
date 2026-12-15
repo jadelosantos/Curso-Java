@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultar Fechas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            color: #263238;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .contenedor {
+            background: white;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b64;
+            margin-top: 0;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #687386;
+            margin-bottom: 30px;
+        }
+
+        .formulario {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            min-width: 0;
+            padding: 13px;
+            border: 1px solid #cbd2dc;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        button, .mostrar-todos {
+            display: inline-block;
+            border: 0;
+            border-radius: 7px;
+            padding: 13px 20px;
+            background: #2457a7;
+            color: white;
+            font-size: 14px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        button:hover, .mostrar-todos:hover {
+            background: #193f7c;
+        }
+
+        .mostrar-todos {
+            background: #64748b;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #243b64;
+            margin-top: 30px;
+        }
+
+        .tabla-contenedor {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border-bottom: 1px solid #e1e6ed;
+            padding: 13px;
+            text-align: left;
+        }
+
+        th {
+            background: #243b64;
+            color: white;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f7f9fc;
+        }
+
+        .sin-resultados {
+            text-align: center;
+            color: #687386;
+            padding: 22px;
+        }
+
+        .total {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #243b64;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .contenedor {
+                padding: 20px 15px;
+            }
+
+            .formulario {
+                flex-direction: column;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="contenedor">
+
+    <h1>Consultar Fechas</h1>
+
+    <h2>Resultados de búsqueda</h2>
+
+    <div class="tabla-contenedor">
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>NOMBRE</th>
+                <th>FECHA DE ENTRADA</th>
+                <th>FECHA DE SALIDA</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            <tr th:each="f : ${fechas}">
+                <td th:text="${f.id}"></td>
+                <td th:text="${f.nombre}"></td>
+                <td th:text="${f.fecha_entrada}"></td>
+                <td th:text="${f.fecha_salida}"></td>
+            </tr>
+
+            <tr th:if="${#lists.isEmpty(fechas)}">
+                <td colspan="4" class="sin-resultados">
+                    No se han encontrado resultados.
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="total">
+        Total de resultados:
+        <span th:text="${total}">0</span>
+    </p>
+
+</div>
+</body>
+</html>
